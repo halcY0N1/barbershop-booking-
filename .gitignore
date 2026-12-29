@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Окружение
+.venv/
+venv/
+
+# Переменные окружения и секреты
+.env
+.env.*
+
+# Локальная база данных
+*.sqlite3
+*.db
+
+# Прочее
+.DS_Store
+
+NOTES.md
